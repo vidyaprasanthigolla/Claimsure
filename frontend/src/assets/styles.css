@@ -1,0 +1,97 @@
+:root {
+  --cs-navy: #0f2544;
+  --cs-navy-hover: #17355f;
+  --cs-bg-light: #f4f6f9;
+}
+
+body {
+  background-color: var(--cs-bg-light);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #1e293b;
+}
+
+.bg-app-light {
+  background-color: var(--cs-bg-light);
+}
+
+.bg-navy {
+  background-color: var(--cs-navy);
+}
+
+.sidebar-navy {
+  width: 250px;
+  min-width: 250px;
+  background-color: var(--cs-navy);
+}
+
+.sidebar-link:hover {
+  background-color: var(--cs-navy-hover);
+  color: #ffffff !important;
+}
+
+@media (max-width: 991.98px) {
+  .sidebar-navy {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: -260px;
+    z-index: 1050;
+    transition: left 0.2s ease;
+  }
+
+  .sidebar-navy.sidebar-open {
+    left: 0;
+  }
+
+  .sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(15, 37, 68, 0.45);
+    z-index: 1040;
+  }
+}
+
+/* Claim Status Colors */
+.badge-status-grey {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.badge-status-blue {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+.badge-status-orange {
+  background-color: #ffedd5;
+  color: #c2410c;
+}
+
+.badge-status-yellow {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.badge-status-purple {
+  background-color: #ede9fe;
+  color: #6d28d9;
+}
+
+.badge-status-green {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.badge-status-red {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -5px;
+  top: 4px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
