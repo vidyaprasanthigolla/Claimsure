@@ -356,7 +356,7 @@ Deploy the generated `frontend/dist/` folder to Vercel, Netlify, or Cloudflare P
 
 ---
 
-## Production Deployment (Without Docker)
+## Production Deployment 
 
 1. Provision a managed PostgreSQL database (e.g., Render PostgreSQL, Railway, Supabase, or Neon).
 2. Set production environment variables on your host (`ENVIRONMENT=production`, `DEBUG=False`, a strong `SECRET_KEY`, production `DATABASE_URL`, and allowed `BACKEND_CORS_ORIGINS`).
