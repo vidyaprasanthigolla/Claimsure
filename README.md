@@ -183,7 +183,7 @@ Generate a strong secret key:
 python -c "import secrets; print(secrets.token_urlsafe(32))"
 ```
 
-### 3. Database Setup (SQLite Default — No Docker or PostgreSQL Required)
+### 3. Database Setup (SQLite Default)
 
 ClaimSure uses SQLite (`DATABASE_URL=sqlite:///./claimsure.db`) with foreign-key enforcement (`PRAGMA foreign_keys=ON`) out of the box.
 
